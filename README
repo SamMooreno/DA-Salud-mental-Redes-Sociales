@@ -1,0 +1,50 @@
+# Proyecto: Redes Sociales y Salud Mental
+
+## Descripción General
+Este proyecto analiza cómo el uso de redes sociales está impactando la salud mental y el rendimiento académico de los jóvenes. La base de datos recopila información sobre estudiantes, su comportamiento en redes sociales y diferentes indicadores de salud mental, permitiendo identificar patrones, riesgos y tendencias.
+
+## Problema
+El uso excesivo de redes sociales puede generar efectos negativos en los jóvenes, tales como:
+- Alteraciones en las horas de sueño.
+- Disminución del rendimiento académico.
+- Conflictos interpersonales relacionados con la interacción en redes.
+- Riesgos de adicción a plataformas digitales.
+
+## Solución
+La base de datos y los scripts desarrollados permiten:
+- Identificar estudiantes con alto riesgo de adicción.
+- Analizar correlaciones entre uso de redes sociales, sueño y salud mental.
+- Generar alertas y reportes sobre patrones de consumo y riesgos asociados.
+- Visualizar tendencias mensuales y resúmenes por país, género y plataforma más utilizada.
+
+## Objetivos del Proyecto
+- Consolidar datos de estudiantes, redes sociales y salud mental en una BD estructurada y normalizada.
+- Crear procedimientos almacenados, vistas y funciones para análisis avanzados.
+- Habilitar consultas y reportes que ayuden a tomar decisiones educativas y preventivas.
+- Implementar mecanismos de auditoría y alertas automáticas para la gestión de riesgos.
+
+## Estructura de la Base de Datos
+- **Esquemas:**
+  - `Estudiantes`: Información básica del estudiante.
+  - `Analitica`: Datos de redes sociales, salud mental, vistas, procedimientos y triggers.
+- **Tablas Principales:**
+  - `Estudiantes`: Información demográfica y académica.
+  - `RedesSociales`: Registro del uso de plataformas y niveles de adicción.
+  - `SaludMental`: Indicadores de salud mental y sueño.
+  - `Calendario`: Tabla auxiliar para análisis temporal.
+- **Vistas y Procedimientos:** Consolidan y analizan la información para generar insights.
+- **Triggers y Funciones:** Alertas automáticas y cálculos de riesgo de adicción y salud mental.
+
+## Herramientas y Tecnologías
+- SQL Server para la gestión de la base de datos.
+- SQL Server Management Studio (SSMS) para administración y ejecución de scripts.
+- CSV como formato de carga inicial de datos.
+
+## Uso y Beneficios
+- La BD permite consultas analíticas avanzadas sobre los efectos del uso de redes sociales.
+- Facilita la generación de reportes y dashboards para seguimiento de indicadores.
+- Permite la investigación y la toma de decisiones basadas en datos para programas educativos y de prevención.
+
+## Contacto
+- **Responsable del proyecto:** Samantha Moreno
+- **Correo:** sammoorenoo92502@gmail.com
